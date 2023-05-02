@@ -1,0 +1,7 @@
+We found these issues as a good set of starting point:
+- [Set icon from file doesn't work for me · Issue #1217 · CatimaLoyalty/Android (github.com)](https://github.com/CatimaLoyalty/Android/issues/1217)
+- [java.util.NoSuchElementException in LoyaltyCardEditActivity ChooseCardImage onClick · Issue #1211 · CatimaLoyalty/Android (github.com)](https://github.com/CatimaLoyalty/Android/issues/1211)
+- [Crash when returning if date picker was left open · Issue #1201 · CatimaLoyalty/Android (github.com)](https://github.com/CatimaLoyalty/Android/issues/1201)
+
+But at the end we decide to work in these 3 issues:
+1. [Set icon from file doesn't work for me · Issue #1217 · CatimaLoyalty/Android (github.com)](https://github.com/CatimaLoyalty/Android/issues/1217) 
