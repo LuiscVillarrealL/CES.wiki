@@ -41,5 +41,5 @@ This will apply to all photo pickers:
 ## Use case diagram
 <img width="507" alt="image" src="https://user-images.githubusercontent.com/48328690/236449059-c66aa3a5-db4e-41ad-9da3-2463bacf0a14.png">
 
-In this diagram we are representing the different use cases that are part of the application. we color on blue the items that we need to modify for make sure or User stories are working.
+In this diagram we are representing the different use cases that are related to the issue. we color on blue the items that we need to modify for make sure that User stories are working properly.
 
