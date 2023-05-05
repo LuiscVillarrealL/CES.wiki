@@ -43,3 +43,22 @@ This will apply to all photo pickers:
 
 In this diagram we are representing the different use cases that are related to the issue. we color on blue the items that we need to modify for make sure that User stories are working properly.
 
+## Source code files
+### File: app\build.gradle
+Here we could add some libraries and define some properties for the project:
+`dependencies {
+// AndroidX
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.exifinterface:exifinterface:1.3.6'
+    implementation 'androidx.palette:palette:1.0.0'
+    implementation 'androidx.preference:preference:1.2.0'
+    implementation 'com.google.android.material:material:1.8.0'
+    implementation 'com.github.yalantis:ucrop:2.2.8'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.3'
+    ...
+}
+`
+### File: app\src\main\java\protect\card_locker\ScanActivity.java
+### Flie: app\src\main\java\protect\card_locker\LoyaltyCardEditActivity.java
+
