@@ -110,6 +110,7 @@ The first thing to see where the code has to be updated in this case is the way 
 - When you create a card, you can define an icon or image / in the Photos tab (define the front and back images).
 - When editing a card, you can define an icon or image / in the Photos tab (define the front and back images).
 - When you want to extract a barcode or QR code. I started looking through the layout for the ids of the buttons that led to these operations.
+
 For example, in case 3: there is a button with the ID: addFromImage that is used in the activity: ScanActivity. After finding the buttons, we have to look for the functions that are called by them and where we want to make a change in the way it currently operates.
 
 To analyze a simple example of what I am looking for, I used Chatgpt to generate a code that, when crushing a button, allows me to select an image from my files, and what was generated was the following:
