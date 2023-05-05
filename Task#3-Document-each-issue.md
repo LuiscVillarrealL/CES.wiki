@@ -14,9 +14,9 @@ Avoid auto-installing things from Google Play Services, because the owner dislik
 Just use this new standard if it is available in the Android Version. We'll always use the picker for just one single image.
 
 This will apply to all photo pickers:
-Adding a card from file on the + screen
-Setting an icon
-Setting a photo
+- Adding a card from file on the + screen
+- Setting an icon
+- Setting a photo
 ### Important Information:
 - The Photo Picker is a new approach in Android for allowing users to select and import images into their apps.
 - Alternative to the older approach of using the system's built-in Gallery app or Intent chooser to select images.
@@ -26,11 +26,8 @@ Why this issue is important?
 
 Some benefits of using the Photo Picker approach include:
 
-It provides a consistent and reliable way for users to select and import images across different Android devices and versions.
-It allows developers to customize the user interface and user experience of the photo picker to match their app's design and branding.
-It provides more granular control over image selection and import, such as the ability to filter images by type or size, or to restrict access to specific image sources.
-It integrates seamlessly with the CameraX library, which provides a simplified and standardized API for working with images and the camera on Android devices.
-Overall, the Photo Picker is a modern and user-friendly approach to image selection and import on Android, and is a welcome addition to the Android developer toolkit.
+- Provides a consistent and reliable way for users to select and import images or videos using the phone.
+- Provides more control over image selection and import, such as the ability to filter images by type or size, or to restrict access to specific image sources.
 
 
 # Issue #2: 
