@@ -104,3 +104,76 @@ private void selectImageFromGallery(int type) {
 
 # Design of the fix
 # Fix source code
+
+The first thing to see where the code that has to be updated in this case is the way in which images are selected. First you have to look for in which situations the user is allowed to select an image from his gallery or his files. We found that the user is allowed to select an image in 3 cases:
+1.	When you create a card and you can define an icon or image / in the Photos tab (define front and back image).
+2.	When editing a card you can define an icon or image / in the Photos tab (define front and back image).
+3.	When you want to extract a barcode or QR code.
+I started looking through the layout for the ids of the buttons that led to these operations. For example in case 3: there is a button with the ID: addFromImage which has use in the activity: ScanActivity. After finding the buttons, we have to look for the functions that are called by them and where we want to make the change in the way it currently operates. 
+ 
+ 
+ 
+ 
+To analyze a simple example ofwhat I am looking for I used chatgpt to generate a code that when crushing a button allows me to select an image from my files and what was generated was the following: 
+~~~java
+Button selectImageBtn = findViewById(R.id.selectImageBtn);
+selectImageBtn.setOnClickListener(new View. OnClickListener() {
+    @Override
+    public void onClick(View v) {
+        //Create an intent to open the file chooser
+        Intent intent = new Intent(Intent.ACTION_GET_CONTENT);
+        intent.setType("image/*");
+
+        //Start the activity to select a file
+        startActivityForResult(Intent.createChooser(intent, " Select Picture"), PICK_IMAGE_REQUEST);
+    }
+});
+
+//Override the onActivityResult method to handle the result of the file chooser activity
+@Override
+protected void onActivityResult(int requestCode, int resultCode, Intent data) { 
+super.onActivityResult(requestCode, resultCode, data);
+
+if (requestCode == PICK_IMAGE_REQUEST && resultCode == RESULT_OK  && data != null && data.getData() != null) {
+        //Get the selected image URI
+        Uri selectedImageUri = data.getData();
+
+        //Do something with the selected image URI, such as display it in an ImageView
+        ImageView imageView = findViewById(R.id.imageView);
+        imageView.setImageURI(selectedImageUri);
+    }
+}
+~~~
+
+Within the code I found that it leads to require permissions and if these are accepted then executed a certain function (in this case addFromImageAfterPermission):
+ 
+In that function wasthe following code which in principle is our goal to modify:
+ 
+Analysis of the code:
+1.	The method starts by creating two intents: "photoPickerIntent" and "contentIntent". Both intents have the type "image/*", which means that they will only show images to the user.
+2.	The "photoPickerIntent" is created using the "ACTION_PICK" action, which will open the device's gallery app and allow the user to select an image.
+3.	The "contentIntent" is created using the "ACTION_GET_CONTENT" action, which will open a file picker and allow the user to select an image from any file manager app on the device.
+4.	The "chooserIntent" is created using the "createChooser" method, which allows the user to choose between the gallery and file picker options. The title of the chooser dialog is set to the string resource "R.string.addFromImage".
+5.	An extra intent is added to the chooser intent using the "putExtra" method. This extra intent is the "contentIntent" created earlier, which will show up as a second option in the chooser dialog.
+6.	Finally, the "photoPickerLauncher" is launched using the "launch" method, which takes the chooser intent as a parameter. This method will open the chooser dialog and allow the user to select an image. If no app is available to handle the intent, the "ActivityNotFoundException" will be caught and a toast message will be displayed to the user.
+The changes that we made in the code to fulfill the goal of refactor the way to use an image of the phone in the application.
+ 
+
+For the edit layer we found that thumbnail variable is the layout part that when is clicked the Choose card image is performed.
+ 
+ 
+ 
+This class contains the logic to execute when a certain item is clicked within the view so we found that there were defined the different options for the elements that interested us that in this case were: cardImageFront, cardImageBack and thumbnail.
+But what really interested us is when theoption select image from gallery was selected:
+ 
+We realized that this piece of code only dealt with the permissions so searching through the word image we found the following function which was executed if the permissions were given correctly:
+ 
+
+•	issue. Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.
+•	requirements. If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
+•	Source code files. List the names of the files and code fragments, directly and indirectly, involved with the issue.
+•	design of the fix. Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)
+•	fix source code. Describe the code you wrote to resolve the issue, packaging it as a patch file.
+•	submit the fix. Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.
+
+
