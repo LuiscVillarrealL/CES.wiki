@@ -6,10 +6,13 @@ Github
 ### Link: 
 https://github.com/CatimaLoyalty/Android/issues/1261
 ### Description: 
-Modify the code to use the new standard "Photo Picker" for Android. 
+Modify the code to use the new standard "Photo Picker" for Android.
+ 
 The new standard is defined here: https://developer.android.com/training/data-storage/shared/photopicker
+
 Avoid auto-installing things from Google Play Services, because the owner dislikes apps doing system-level things without the permission of the user. 
 Just use this new standard if it is available in the Android Version. We'll always use the picker for just one single image.
+
 This will apply to all photo pickers:
 Adding a card from file on the + screen
 Setting an icon
