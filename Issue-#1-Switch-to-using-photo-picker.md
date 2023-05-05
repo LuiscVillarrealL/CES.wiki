@@ -1,11 +1,11 @@
-# Issue description:
-## Repository: 
+# Issue description
+## Repository
 Github
 
-## Link: 
+## Link
 https://github.com/CatimaLoyalty/Android/issues/1261
 
-## Description: 
+## Description
 Modify the code to use the new standard "Photo Picker" for Android.
  
 The new standard is defined here: https://developer.android.com/training/data-storage/shared/photopicker
@@ -18,19 +18,19 @@ This will apply to all photo pickers:
 - Setting an icon
 - Setting a photo
 
-## Important Information:
+## Important Information
 - The Photo Picker is a new approach in Android for allowing users to select and import images into their apps.
 - Alternative to the older approach of using the system's built-in Gallery app or Intent chooser to select images.
 - New feature of the Android Jetpack library.
 - Allows developers to embed a user-friendly photo picker directly into their app's UI, which provides a consistent and reliable way for users to select images or videos.
 - The photo picker is available on devices that Run Android 11 (API level 30) or higher (without any automatic installation of the backported photo picker)
 
-## Some benefits of using the Photo Picker approach include:
+## Some benefits of using the Photo Picker approach include
 - Provides a consistent and reliable way for users to select and import images or videos using the phone.
 - Provides more control over image selection and import, such as the ability to filter images by type or size, or to restrict access to specific image sources.
 
-# Requirements:
-## User stories:
+# Requirements
+## User stories
 [the next user stories are for users with Android phones that have an Android version higher than 11]
 - As a user of the app Catima, I want to Add a QRCode or BarCode to my new card using the new photo picker so that I can use my photos in a reliable way.
 - As a user of the app Catima, I want to Add an Icon to my new card using the new photo picker so that I can use my photos in a reliable way.
@@ -38,7 +38,8 @@ This will apply to all photo pickers:
 - As a user of the app Catima, I want to Add a Front or Back Image associated to my new card using the new photo picker so that I can use my photos in a reliable way.
 - As a user of the app Catima, I want to Edit a Front or Back Image associated to my new card using the new photo picker so that I can use my photos in a reliable way.
 
-## User case diagram:
+## Use case diagram
 <img width="507" alt="image" src="https://user-images.githubusercontent.com/48328690/236449059-c66aa3a5-db4e-41ad-9da3-2463bacf0a14.png">
 
+In this diagram we are representing the different use cases that are part of the application. we color on blue the items that we need to modify for make sure or User stories are working.
 
