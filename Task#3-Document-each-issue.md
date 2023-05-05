@@ -67,3 +67,7 @@ This bug happens when using the app and trying to take a picture after the user 
                             throw new NoSuchElementException(e.getMessage());
                         }
                     })
+
+### Conclusion for issue
+At the end, this seemly complicated issue ended up being badly placed exception catched. It was solved by just adding the
+correct catch but the exception wasnt easy to find.
