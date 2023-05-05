@@ -1,4 +1,6 @@
-The objective here is to not allow the user to leave the card name empty when he/she is trying to create/edit a card.
+Objective: 
+* Do not allow the user to leave the card name empty when he/she is trying to create/edit a card.
+
 > Before solving this issue the user did not have a warning that the card name shouldn't be empty
 
 > After  solving the user now gets the warning
