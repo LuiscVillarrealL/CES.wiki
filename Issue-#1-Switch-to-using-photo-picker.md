@@ -62,7 +62,7 @@ dependencies {
 ~~~
 
 ### File: app\src\main\java\protect\card_locker\ScanActivity.java
-The scan activity help the user to scan a QRCode or BarCode and add it to a card. This file has a function that help adding the barCode or the QRCode from an image:
+The scan activity helps the user to scan a QRCode or BarCode and add it to a card. This file has a function that help adding the barCode or the QRCode from an image:
 ~~~java
 private void addFromImageAfterPermission() {
         Intent photoPickerIntent = new Intent(Intent.ACTION_PICK);
@@ -81,4 +81,23 @@ private void addFromImageAfterPermission() {
     }
 ~~~
 ### Flie: app\src\main\java\protect\card_locker\LoyaltyCardEditActivity.java
+The Loyalty Card Edit activity helps the user to define images for a specific part of a card. This file has a function that help adding an image for an icon of a card or a front or back photo of the card:
+~~~java
+private void selectImageFromGallery(int type) {
+        mRequestedImage = type;
 
+        Intent photoPickerIntent = new Intent(Intent.ACTION_PICK);
+        photoPickerIntent.setType("image/*");
+        Intent contentIntent = new Intent(Intent.ACTION_GET_CONTENT);
+        contentIntent.setType("image/*");
+        Intent chooserIntent = Intent.createChooser(photoPickerIntent, getString(R.string.addFromImage));
+        chooserIntent.putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[] { contentIntent });
+
+        try {
+            mPhotoPickerLauncher.launch(chooserIntent);
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(getApplicationContext(), R.string.failedLaunchingPhotoPicker, Toast.LENGTH_LONG).show();
+            Log.e(TAG, "No activity found to handle intent", e);
+        }
+    }
+~~~
