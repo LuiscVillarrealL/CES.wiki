@@ -46,7 +46,7 @@ In this diagram we are representing the different use cases that are related to 
 ## Source code files
 ### File: app\build.gradle
 Here we could add some libraries and define some properties for the project:
-
+~~~
 dependencies {
 // AndroidX
     implementation 'androidx.appcompat:appcompat:1.6.1'
@@ -59,6 +59,7 @@ dependencies {
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.3'
     //...
 }
+~~~
 
 ### File: app\src\main\java\protect\card_locker\ScanActivity.java
 ### Flie: app\src\main\java\protect\card_locker\LoyaltyCardEditActivity.java
