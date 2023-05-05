@@ -101,3 +101,6 @@ private void selectImageFromGallery(int type) {
         }
     }
 ~~~
+
+# Design of the fix
+# Fix source code
