@@ -38,3 +38,7 @@ This will apply to all photo pickers:
 - As a user of the app Catima, I want to Add a Front or Back Image associated to my new card using the new photo picker so that I can use my photos in a reliable way.
 - As a user of the app Catima, I want to Edit a Front or Back Image associated to my new card using the new photo picker so that I can use my photos in a reliable way.
 
+## User case diagram:
+<img width="507" alt="image" src="https://user-images.githubusercontent.com/48328690/236449059-c66aa3a5-db4e-41ad-9da3-2463bacf0a14.png">
+
+
