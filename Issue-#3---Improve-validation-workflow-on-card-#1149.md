@@ -33,6 +33,7 @@ The user should be able to:
 1. The user should be able to get automatically the card name, identifier, and Qr type by reading the Qr code.
 
 **As a user, I want to be able to edit a card**
+
 Constraints:
 - Card needs to be added
 - The user needs to be on the edit card screen
@@ -43,6 +44,16 @@ Constraints:
 
 ![image](https://user-images.githubusercontent.com/62315509/236443366-e894d3e6-8f8e-4658-9757-485a8716a7be.png)
 
-
 ![image](https://user-images.githubusercontent.com/62315509/236443446-f2b74120-5cfa-481e-b08a-29d09fe2baa5.png)
+
+# Conclusion
+
+Before the user was able to do steps of creating or editing the card and he/she would only be possible to know that the card name couldn't be empty  or blank, now the user receives sees a notification next to the input box showing a message that the card should not be empty
+
+Status of the issue:
+
+![image](https://user-images.githubusercontent.com/62315509/236706918-7eefa777-5650-4762-a018-fa5bb942007a.png)
+
+
+
 
