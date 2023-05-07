@@ -5,6 +5,8 @@ Github
 ## Link
 https://github.com/CatimaLoyalty/Android/issues/1261
 
+pull request: https://github.com/CatimaLoyalty/Android/pull/1288
+
 ## Description
 Modify the code to use the new standard "Photo Picker" for Android.
  
