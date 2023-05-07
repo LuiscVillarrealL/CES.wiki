@@ -105,15 +105,26 @@ private void selectImageFromGallery(int type) {
 # Design of the fix
 # Fix source code
 
-The first thing to see where the code has to be updated in this case is the way in which images are selected. First, you have to look for situations in which the user is allowed to select an image from his gallery or his files. We found that the user is allowed to select an image in three cases:
+The first thing to find is where the code has to be updated in this case is the way in which images are selected. First, we have to look for situations in which the user is allowed to select an image from his gallery or his files. We found that the user is allowed to select an image in three cases:
 
 - When you create a card, you can define an icon or image / in the Photos tab (define the front and back images).
 - When editing a card, you can define an icon or image / in the Photos tab (define the front and back images).
-- When you want to extract a barcode or QR code. I started looking through the layout for the ids of the buttons that led to these operations.
+- When you want to extract a barcode or QR code. 
+
+I started looking through the layout for the ids of the buttons that led to these operations.
+
+![image](https://user-images.githubusercontent.com/48328690/236690404-286a1570-d84d-4d05-a1d3-52e8c23cb6d4.png)
+
+![image](https://user-images.githubusercontent.com/48328690/236690387-1af4e478-fd28-4a6a-9769-3c26ecbff526.png)
+
 
 For example, in case 3: there is a button with the ID: addFromImage that is used in the activity: ScanActivity. After finding the buttons, we have to look for the functions that are called by them and where we want to make a change in the way it currently operates.
 
-To analyze a simple example of what I am looking for, I used Chatgpt to generate a code that, when crushing a button, allows me to select an image from my files, and what was generated was the following:
+![image](https://user-images.githubusercontent.com/48328690/236690431-18bbad9c-aec4-4215-9f26-c2dae2e390d4.png)
+![image](https://user-images.githubusercontent.com/48328690/236690472-a28f623c-6f8c-4c75-aeba-3c3066005ae0.png)
+
+
+To analyze a simple example of what I am looking for, I used ChatGPT to generate a code that, when crushing a button, allows me to select an image from my files, and what was generated was the following code:
 ~~~java
 Button selectImageBtn = findViewById(R.id.selectImageBtn);
 selectImageBtn.setOnClickListener(new View. OnClickListener() {
@@ -146,33 +157,79 @@ if (requestCode == PICK_IMAGE_REQUEST && resultCode == RESULT_OK  && data != nul
 
 Within the code I found that it leads to require permissions and if these are accepted then executed a certain function (in this case addFromImageAfterPermission):
  
-In that function wasthe following code which in principle is our goal to modify:
+![image](https://user-images.githubusercontent.com/48328690/236691523-0642bd94-c0d5-4583-bfa9-c70d14f66e7e.png)
+
+In that function was the following code which in principle is our goal to modify:
  
+~~~java
+private void addFromImageAfterPermission() {
+        Intent photoPickerIntent = new Intent(Intent.ACTION_PICK);
+        photoPickerIntent.setType("image/*");
+        Intent contentIntent = new Intent(Intent.ACTION_GET_CONTENT);
+        contentIntent.setType("image/*");
+
+        Intent chooserIntent = Intent.createChooser(photoPickerIntent, getString(R.string.addFromImage));
+        chooserIntent.putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[] { contentIntent });
+        try {
+            photoPickerLauncher.launch(chooserIntent);
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(getApplicationContext(), R.string.failedLaunchingPhotoPicker, Toast.LENGTH_LONG).show();
+            Log.e(TAG, "No activity found to handle intent", e);
+        }
+    }
+~~~
+
 Analysis of the code:
 1.	The method starts by creating two intents: "photoPickerIntent" and "contentIntent". Both intents have the type "image/*", which means that they will only show images to the user.
-2.	The "photoPickerIntent" is created using the "ACTION_PICK" action, which will open the device's gallery app and allow the user to select an image.
-3.	The "contentIntent" is created using the "ACTION_GET_CONTENT" action, which will open a file picker and allow the user to select an image from any file manager app on the device.
-4.	The "chooserIntent" is created using the "createChooser" method, which allows the user to choose between the gallery and file picker options. The title of the chooser dialog is set to the string resource "R.string.addFromImage".
-5.	An extra intent is added to the chooser intent using the "putExtra" method. This extra intent is the "contentIntent" created earlier, which will show up as a second option in the chooser dialog.
-6.	Finally, the "photoPickerLauncher" is launched using the "launch" method, which takes the chooser intent as a parameter. This method will open the chooser dialog and allow the user to select an image. If no app is available to handle the intent, the "ActivityNotFoundException" will be caught and a toast message will be displayed to the user.
-The changes that we made in the code to fulfill the goal of refactor the way to use an image of the phone in the application.
+2.	The "photoPickerIntent" is created using the "ACTION_PICK" action, which will open the device's gallery app.
+3.	The "contentIntent" is created using the "ACTION_GET_CONTENT" action, which will open a file picker.
+4.	The "chooserIntent" was created using the "createChooser" method, which allows the user to choose between the gallery and file picker options. 
+
+The changes that we made in the code to fulfill the goal of refactoring the way to select an image of the phone in the application.
  
+~~~java
+private void addFromImageAfterPermission() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            // Use the new photo picker on devices where it is available
+            try {
+                // Registers a photo picker activity launcher in single-select mode.
+                pickMedia.launch(new PickVisualMediaRequest.Builder()
+                        .setMediaType(ActivityResultContracts.PickVisualMedia.ImageOnly.INSTANCE)
+                        .build());
+            } catch (ActivityNotFoundException e) {
+                Toast.makeText(getApplicationContext(), R.string.failedLaunchingPhotoPicker, Toast.LENGTH_LONG).show();
+                Log.e(TAG, "No activity found to handle intent", e);
+            }
+        } else {
+            Intent photoPickerIntent = new Intent(Intent.ACTION_PICK);
+            photoPickerIntent.setType("image/*");
+            Intent contentIntent = new Intent(Intent.ACTION_GET_CONTENT);
+            contentIntent.setType("image/*");
+
+            Intent chooserIntent = Intent.createChooser(photoPickerIntent, getString(R.string.addFromImage));
+            chooserIntent.putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[]{contentIntent});
+            try {
+                photoPickerLauncher.launch(chooserIntent);
+            } catch (ActivityNotFoundException e) {
+                Toast.makeText(getApplicationContext(), R.string.failedLaunchingPhotoPicker, Toast.LENGTH_LONG).show();
+                Log.e(TAG, "No activity found to handle intent", e);
+            }
+        }
+    }
+~~~
 
 For the edit layer we found that thumbnail variable is the layout part that when is clicked the Choose card image is performed.
- 
- 
+
+![image](https://user-images.githubusercontent.com/48328690/236692030-bbc42612-4b80-4a6a-9c9c-fbf3a032535e.png)
+![image](https://user-images.githubusercontent.com/48328690/236692039-903b6b56-fe2f-4cf8-b8f0-7beb9f23f651.png)
+![image](https://user-images.githubusercontent.com/48328690/236692063-4a5013a5-5c27-4455-a88b-fc718796ac55.png)
  
 This class contains the logic to execute when a certain item is clicked within the view so we found that there were defined the different options for the elements that interested us that in this case were: cardImageFront, cardImageBack and thumbnail.
-But what really interested us is when theoption select image from gallery was selected:
+But what really interested us is when the option _select image from gallery_ was selected:
  
+![image](https://user-images.githubusercontent.com/48328690/236692144-407988e8-e7d7-4c0a-8d3c-fdd896828441.png)
+
 We realized that this piece of code only dealt with the permissions so searching through the word image we found the following function which was executed if the permissions were given correctly:
  
-
-•	issue. Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.
-•	requirements. If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
-•	Source code files. List the names of the files and code fragments, directly and indirectly, involved with the issue.
-•	design of the fix. Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)
-•	fix source code. Describe the code you wrote to resolve the issue, packaging it as a patch file.
-•	submit the fix. Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.
-
+![image](https://user-images.githubusercontent.com/48328690/236692256-36992757-b8d9-467a-a261-2baa30cb6feb.png)
 
