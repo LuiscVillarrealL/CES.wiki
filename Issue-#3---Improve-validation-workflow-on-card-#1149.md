@@ -13,15 +13,29 @@
 
 # Source code changes
 
-# User stories
-## As a user, I want to be able to add a card manually or using a QR code
-- Manually
-- Qr code
+![image](https://user-images.githubusercontent.com/62315509/236706577-b9904fd9-382a-48fc-8f68-5016545917dc.png)
 
-##  As a user, I want to be able to edit a card
+![image](https://user-images.githubusercontent.com/62315509/236706627-ac55b40e-1098-4cab-9dae-7b4e2089801e.png)
+
+
+
+# User stories
+**As a user, I want to be able to add a card manually or using a QR code**
+
+Manually
+
+The user should be able to:
+1. Enter the card name
+2. The user card identifier
+3. The user should be able to choose the type of Qr code if he wants
+
+- Qr code
+1. The user should be able to get automatically the card name, identifier, and Qr type by reading the Qr code.
+
+**As a user, I want to be able to edit a card**
 Constraints:
 - Card needs to be added
-- User needs to be on edit card screen
+- The user needs to be on the edit card screen
 - After making the changes he should save them
 
 
