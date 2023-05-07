@@ -102,7 +102,6 @@ private void selectImageFromGallery(int type) {
     }
 ~~~
 
-# Design of the fix
 # Fix source code
 
 The first thing to find is where the code has to be updated in this case is the way in which images are selected. First, we have to look for situations in which the user is allowed to select an image from his gallery or his files. We found that the user is allowed to select an image in three cases:
