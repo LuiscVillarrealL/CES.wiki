@@ -1,4 +1,6 @@
 # Link to the issue: https://github.com/CatimaLoyalty/Android/issues/1149
+# Link to the PR: https://github.com/CatimaLoyalty/Android/pull/1289
+
 
 # Objective: 
 * Do not allow the user to leave the card name empty when he/she is trying to create/edit a card.
