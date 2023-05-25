@@ -15,25 +15,18 @@ For instance, the document specifies the need to provide explanations for our wo
 
 [Provide an explanation for the rating given and suggest specific improvements, such as adding examples, clarifying ambiguous sections, or expanding on important concepts.]
 The artifacts that we found and we are able to evaluate are:
-- readme file
--- Clarity: 5/5
-[Provide an explanation]
--- Completeness: 3/5
-[Provide an explanation]
--- Relevance: 3/5
-[Provide an explanation]
+- Readme file:
+    - Clarity: 5/5 [Provide an explanation]
+    - Completeness: 3/5 [Provide an explanation]
+    - Relevance: 3/5 [Provide an explanation]
+
 - Contributing file
--- Clarity: 4/5
-[Provide an explanation]
--- Completeness: 4/5
-[Provide an explanation]
--- Relevance: 5/5
-[Provide an explanation]
+    - Clarity: 4/5 [Provide an explanation]
+    - Completeness: 4/5 [Provide an explanation]
+    - Relevance: 5/5 [Provide an explanation]
+
 - Changelog file 
--- Clarity: 5/5
-[Provide an explanation]
--- Completeness: 5/5
-[Provide an explanation]
--- Relevance: 4/5
-[Provide an explanation]
+    - Clarity: 5/5 [Provide an explanation]
+    - Completeness: 5/5 [Provide an explanation]
+    - Relevance: 4/5 [Provide an explanation]
 
