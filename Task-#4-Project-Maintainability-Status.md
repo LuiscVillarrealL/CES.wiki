@@ -30,3 +30,43 @@ The artifacts that we found and we are able to evaluate are:
     - Completeness: 5/5 [Provide an explanation]
     - Relevance: 4/5 [Provide an explanation]
 
+# Source Code Quality
+- Readability: 5/5
+
+- Consistency: 5/5
+
+We found that they take care of maintaining the same structure for each file. An example of this can be seen in the following picture:
+
+![image](https://github.com/LuiscVillarrealL/CES/assets/48328690/73a3a80e-0d80-4279-9f93-e4454258d443)
+
+- Understanding: 5/5
+
+First, we want to highlight that the code we found is easy to understand due to its organized structure. We found it easy to locate variables, constants, and functions, as they have been granularly organized. Although some files have more than 250 lines of code, they are well-organized and the variables have meaningful names that help understand what is happening in the application.
+
+However, we would suggest improving the file organization by using folders. This would make the codebase look cleaner and make it easier to find specific files for editing. The current organization is as follows:
+
+![image](https://github.com/LuiscVillarrealL/CES/assets/48328690/654c5fab-7178-433d-964b-e68c26bc3da3)
+
+
+
+# Community Support
+
+- Availability of Community Support: 5/5
+    - We didn't need a lot of support from other contributors to make our contributions, but we believe the owner and other contributors are very active because we received quick responses to our pull requests. Additionally, when we were searching for issues, we noticed that many developers commented on their opinions about specific issues or provided ways to resolve them.
+
+- Quality of Community Support: 5/5
+    - The project has a helpful community that addresses queries and provides guidance to users and contributors. For example, when I had an issue, they provided documentation links with all the necessary information for the required improvement.
+
+Suggestions to Enhance Community Support:
+
+- Encouraging Active Participation: Promote engagement within the community by incentivizing users to participate in discussions, answer questions, and contribute their expertise. The project could consider creating a Discord server for easy and efficient communication among contributors. We have noticed that some repositories have already implemented this approach.
+
+- Improving Documentation: Enhance the documentation for community contributors by providing guidelines and examples, making it easier for them to understand and contribute to the project.
+
+# Conclusion
+
+In conclusion, the documentation evaluation for the CatimaLoyalty Android project repository reveals that the documents have relevance and are clear. Moving on to the source code quality evaluation, the project demonstrates excellent readability, consistency, and understanding. We think that the community is really helpful and take this very seriously.
+
+However, there is room for improvement in the building section, specifically by specifying the Android Gradle plugin version for compatibility with Android Studio. Also, we suggest introducing folder organization to enhance the codebase's cleanliness and facilitate easier file navigation. For the communication it would be good to establish a Discord server that could facilitate efficient communication among contributors.
+
+Overall, the CatimaLoyalty Android project demonstrates strong documentation, high-quality source code, and an active and supportive community. By implementing the suggested improvements, the project can further enhance its community engagement and support.
