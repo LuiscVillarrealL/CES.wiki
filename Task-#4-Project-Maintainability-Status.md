@@ -14,8 +14,6 @@ In terms of contributions, we initially did not find any specific information in
 For instance, the document specifies the need to provide explanations for our work and changes. Therefore, when submitting a pull request, we included a description of the problem we aimed to solve, our approach to solving it, and the rationale behind our chosen solution. We believe this is beneficial as it provides the project sponsor or owner with valuable information before they review the code and the associated changes.
 
 
-### TODO: review the evaluation of the artefacts 
-
 The artifacts that we found and we are able to evaluate are:
 - Readme file:
     - Clarity: 5/5 
@@ -23,7 +21,7 @@ The artifacts that we found and we are able to evaluate are:
     - Completeness: 3/5 
         - Like mentioned above the readme is very short and very clear, well that sometimes comes with downsides and one of them is that there isn't a entry point for contributing to the project (e.g. developers guide or note).
     - Relevance: 3/5 
-        - The information present in the portfolio is not very relevant, there is information about the types of Qr codes supported, how to move data from other apps, and, how to build it. In our opinion there should be guidance for using the app, a developer guide, probably the features that the app has, the purpose of the application, and the benefits that come from using it. 
+        - The information present in the portfolio is not very relevant, there is information about the types of Barcodes supported, how to move data from other apps, and how to build it. In our opinion there should be guidance for using the app, a developer guide, probably the features that the app has, the purpose of the application, and the benefits that come from using it. 
 
 - Contributing file
     - Clarity: 4/5 
