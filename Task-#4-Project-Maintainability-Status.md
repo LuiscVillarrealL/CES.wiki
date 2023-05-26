@@ -13,12 +13,18 @@ In terms of contributions, we initially did not find any specific information in
 
 For instance, the document specifies the need to provide explanations for our work and changes. Therefore, when submitting a pull request, we included a description of the problem we aimed to solve, our approach to solving it, and the rationale behind our chosen solution. We believe this is beneficial as it provides the project sponsor or owner with valuable information before they review the code and the associated changes.
 
-[Provide an explanation for the rating given and suggest specific improvements, such as adding examples, clarifying ambiguous sections, or expanding on important concepts.]
+[Provide an explanation for the rating given and suggest specific improvements, such as adding examples, clarifying ambiguous sections, or expanding on important concepts.] 
+
+### TODO: (review) 
+
 The artifacts that we found and we are able to evaluate are:
 - Readme file:
     - Clarity: 5/5 [Provide an explanation]
+        - The readme file is very clear and straight forward, which means that it does not have any excess of information or duplicate information and it is very easy to read and understand. For every section there is short but clear explanation or picture or a guideline (e.g command).
     - Completeness: 3/5 [Provide an explanation]
+        - Like mentioned above the readme is very short and very clear, well that somethimes comes with downsides and one of them is that there isn't a entering point for contributing to the project (e.g developers guide or note).
     - Relevance: 3/5 [Provide an explanation]
+        - The information present on the portfolio is not very relevant, there is information about the types Qr code supported, how to move data from other apps and, how to buid it. Im our opinion there should be guidence for using the app, a develpers guide, probably the features that app has and, the purpose of the application and the benefits that come from using it. 
 
 - Contributing file
     - Clarity: 4/5 [Provide an explanation]
