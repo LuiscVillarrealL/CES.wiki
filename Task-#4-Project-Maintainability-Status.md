@@ -13,38 +13,37 @@ In terms of contributions, we initially did not find any specific information in
 
 For instance, the document specifies the need to provide explanations for our work and changes. Therefore, when submitting a pull request, we included a description of the problem we aimed to solve, our approach to solving it, and the rationale behind our chosen solution. We believe this is beneficial as it provides the project sponsor or owner with valuable information before they review the code and the associated changes.
 
-[Provide an explanation for the rating given and suggest specific improvements, such as adding examples, clarifying ambiguous sections, or expanding on important concepts.] 
 
 ### TODO: (review) 
 
 The artifacts that we found and we are able to evaluate are:
 - Readme file:
-    - Clarity: 5/5 [Provide an explanation]
+    - Clarity: 5/5 
         - The readme file is very clear and straightforward, which means that it does not have any excess of information or duplicate information and it is very easy to read and understand. For every section, there is a short but clear explanation or a picture, or a guideline (e.g. command).
-    - Completeness: 3/5 [Provide an explanation]
+    - Completeness: 3/5 
         - Like mentioned above the readme is very short and very clear, well that sometimes comes with downsides and one of them is that there isn't a entry point for contributing to the project (e.g. developers guide or note).
-    - Relevance: 3/5 [Provide an explanation]
+    - Relevance: 3/5 
         - The information present in the portfolio is not very relevant, there is information about the types of Qr codes supported, how to move data from other apps, and, how to build it. In our opinion there should be guidance for using the app, a developer guide, probably the features that the app has, the purpose of the application, and the benefits that come from using it. 
 
 - Contributing file
-    - Clarity: 4/5 [Provide an explanation]
+    - Clarity: 4/5 
         - The file is clear it only contains information on how to contribute, how to test the code and how to sign it, and, how to submit the patches.
-    - Completeness: 3/5 [Provide an explanation]
+    - Completeness: 3/5 
         - The topics that are present in the file are complete but have a contributing file we were expecting the following information:
             - Requirements and dependencies the contributors should have installed
             - Step-by-step guide on how to set up the environment
             - Instructions on how to find and contribute to the project's issue tracker
        
-    - Relevance: 5/5 [Provide an explanation]
+    - Relevance: 5/5 
         - Basically, the file only contains information or guidelines and steps to follow to finally submit your work.
         
 
 - Changelog file 
-    - Clarity: 5/5 [Provide an explanation]
+    - Clarity: 5/5 
         - The file is very clean, it only has the version number and each version has bullet points on what happened in that release version, even for developing version that is not released yet they keep track of the happenings in this file.
-    - Completeness: 5/5 [Provide an explanation]
+    - Completeness: 5/5
         - Even though for every version there are mainly bullet points of what happened it is well described and some of the points even have the issue number related or the pull request number.
-    - Relevance: 4/5 [Provide an explanation]
+    - Relevance: 4/5 
         - The file only contains happenings for the versions that are present in it so it does not contain any kind of information that is not relevant to the file has is possible to see in the figure below.
 
     
