@@ -28,13 +28,26 @@ The artifacts that we found and we are able to evaluate are:
 
 - Contributing file
     - Clarity: 4/5 [Provide an explanation]
-    - Completeness: 4/5 [Provide an explanation]
+        - The file is clear it only contains information on how to contribute, how to test the code and how to sign it and, how to submit the patches.
+    - Completeness: 3/5 [Provide an explanation]
+        - The topics that are present in the file are complete but has a contributing file we where expecting the following informations:
+            - Requirements and dependencies the contributors should have installed
+            - Step-by-step guide on how to set-up the envoirment
+            - Instructions on how to find and contribute to the project's issue tracker
+       
     - Relevance: 5/5 [Provide an explanation]
+        - Basically the file only contains information or guide lines and steps to follow to finally submit your work.
+        
 
 - Changelog file 
     - Clarity: 5/5 [Provide an explanation]
+        - The file is very clean, it only has the version number and what bullet points on what happend in that release version, even for developing verison that is not released yet they keep track of the happenings in this file.
     - Completeness: 5/5 [Provide an explanation]
+        - Even thought for every version there are mainly bullet points of what happend it well described and some of the points even have the issue number related or the pull request number.
     - Relevance: 4/5 [Provide an explanation]
+        - So file only contains happenings for the versions that are present in it so it does not contain any kind of information that is not relevent to the file has is possible to see in the figure bellow.
+
+    
 
 # Source Code Quality
 - Readability: 5/5
