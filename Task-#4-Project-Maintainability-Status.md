@@ -14,7 +14,7 @@ In terms of contributions, we initially did not find any specific information in
 For instance, the document specifies the need to provide explanations for our work and changes. Therefore, when submitting a pull request, we included a description of the problem we aimed to solve, our approach to solving it, and the rationale behind our chosen solution. We believe this is beneficial as it provides the project sponsor or owner with valuable information before they review the code and the associated changes.
 
 
-### TODO: (review) 
+### TODO: review the evaluation of the artefacts 
 
 The artifacts that we found and we are able to evaluate are:
 - Readme file:
