@@ -20,32 +20,32 @@ For instance, the document specifies the need to provide explanations for our wo
 The artifacts that we found and we are able to evaluate are:
 - Readme file:
     - Clarity: 5/5 [Provide an explanation]
-        - The readme file is very clear and straight forward, which means that it does not have any excess of information or duplicate information and it is very easy to read and understand. For every section there is short but clear explanation or picture or a guideline (e.g command).
+        - The readme file is very clear and straightforward, which means that it does not have any excess of information or duplicate information and it is very easy to read and understand. For every section, there is a short but clear explanation or a picture, or a guideline (e.g. command).
     - Completeness: 3/5 [Provide an explanation]
-        - Like mentioned above the readme is very short and very clear, well that somethimes comes with downsides and one of them is that there isn't a entering point for contributing to the project (e.g developers guide or note).
+        - Like mentioned above the readme is very short and very clear, well that sometimes comes with downsides and one of them is that there isn't a entry point for contributing to the project (e.g. developers guide or note).
     - Relevance: 3/5 [Provide an explanation]
-        - The information present on the portfolio is not very relevant, there is information about the types Qr code supported, how to move data from other apps and, how to buid it. Im our opinion there should be guidence for using the app, a develpers guide, probably the features that app has and, the purpose of the application and the benefits that come from using it. 
+        - The information present in the portfolio is not very relevant, there is information about the types of Qr codes supported, how to move data from other apps, and, how to build it. In our opinion there should be guidance for using the app, a developer guide, probably the features that the app has, the purpose of the application, and the benefits that come from using it. 
 
 - Contributing file
     - Clarity: 4/5 [Provide an explanation]
-        - The file is clear it only contains information on how to contribute, how to test the code and how to sign it and, how to submit the patches.
+        - The file is clear it only contains information on how to contribute, how to test the code and how to sign it, and, how to submit the patches.
     - Completeness: 3/5 [Provide an explanation]
-        - The topics that are present in the file are complete but has a contributing file we where expecting the following informations:
+        - The topics that are present in the file are complete but have a contributing file we were expecting the following information:
             - Requirements and dependencies the contributors should have installed
-            - Step-by-step guide on how to set-up the envoirment
+            - Step-by-step guide on how to set up the environment
             - Instructions on how to find and contribute to the project's issue tracker
        
     - Relevance: 5/5 [Provide an explanation]
-        - Basically the file only contains information or guide lines and steps to follow to finally submit your work.
+        - Basically, the file only contains information or guidelines and steps to follow to finally submit your work.
         
 
 - Changelog file 
     - Clarity: 5/5 [Provide an explanation]
-        - The file is very clean, it only has the version number and what bullet points on what happend in that release version, even for developing verison that is not released yet they keep track of the happenings in this file.
+        - The file is very clean, it only has the version number and each version has bullet points on what happened in that release version, even for developing version that is not released yet they keep track of the happenings in this file.
     - Completeness: 5/5 [Provide an explanation]
-        - Even thought for every version there are mainly bullet points of what happend it well described and some of the points even have the issue number related or the pull request number.
+        - Even though for every version there are mainly bullet points of what happened it is well described and some of the points even have the issue number related or the pull request number.
     - Relevance: 4/5 [Provide an explanation]
-        - So file only contains happenings for the versions that are present in it so it does not contain any kind of information that is not relevent to the file has is possible to see in the figure bellow.
+        - The file only contains happenings for the versions that are present in it so it does not contain any kind of information that is not relevant to the file has is possible to see in the figure below.
 
     
 
@@ -60,7 +60,7 @@ We found that they take care of maintaining the same structure for each file. An
 
 - Understanding: 5/5
 
-First, we want to highlight that the code we found is easy to understand due to its organized structure. We found it easy to locate variables, constants, and functions with good granularity. Although some files have more than 250 lines of code, they are well-organized and the variables have meaningful names that help understand what is happening in the application.
+First, we want to highlight that the code we found it easy to understand due to its organized structure. We found it easy to locate variables, constants, and functions with good granularity. Although some files have more than 250 lines of code, they are well-organized and the variables have meaningful names that help understand what is happening in the application.
 
 However, we would suggest improving the file organization by using folders. This would make the codebase look cleaner and make it easier to find specific files for editing. The current organization is as follows:
 
@@ -86,6 +86,6 @@ Suggestions to Enhance Community Support:
 
 In conclusion, the documentation evaluation for the CatimaLoyalty Android project repository reveals that the documents have relevance and are clear. Moving on to the source code quality evaluation, the project demonstrates excellent readability, consistency, and understanding. We think that the community is really helpful and take this very seriously.
 
-However, there is room for improvement in the building section, specifically by specifying the Android Gradle plugin version for compatibility with Android Studio. Also, we suggest introducing folder organization to enhance the codebase's cleanliness and facilitate easier file navigation. For the communication it would be good to establish a Discord server that could facilitate efficient communication among contributors.
+However, there is room for improvement in the building section, specifically by specifying the Android Gradle plugin version for compatibility with Android Studio. Also, we suggest introducing folder organization to enhance the codebase's cleanliness and facilitate easier file navigation. For communication, it would be good to establish a Discord server that could facilitate efficient communication among contributors.
 
 Overall, the CatimaLoyalty Android project demonstrates strong documentation, high-quality source code, and an active and supportive community. By implementing the suggested improvements, the project can further enhance its community engagement and support.
